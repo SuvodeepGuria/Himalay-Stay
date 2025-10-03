@@ -1,0 +1,53 @@
+#slider-img{
+    /* height: 80%; */
+}
+#location{
+    border: none;
+}
+#location:hover{
+    transform: scale(1.02);
+    transition: 0.5s;
+}
+
+#new-launch{
+    height: 25vh;
+    width: 100%;
+}
+#visa-img{
+    height: 5vh;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+#meal-service{
+    background-color: #cec7f59a;
+}
+.rating-card{
+    border: none;
+    background-color: #cec7f525;
+}
+
+.payment{
+    width: 10vw;
+}
+
+#secure-logo{
+    width: 5vw;
+}
+
+
+#payment-heading{
+    background-color: rgba(0, 128, 0, 0.195);
+}
+
+.service{
+    height: 10vh;
+}
+
+footer{
+    background-color: #212529;
+    color: white;
+}
